@@ -16,3 +16,9 @@ client/dist/
 *.log
 .DS_Store
 .vscode/
+.env
+.env.*
+*.env.local
+*service-account*.json
+*credentials*.json
+*google*key*.json
